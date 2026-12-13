@@ -1,4 +1,4 @@
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+﻿import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -237,7 +237,7 @@ export default function Contact() {
                 <h3 className="text-xl font-bold text-black mb-4">Follow My Work</h3>
                 <div className="flex space-x-4">
                   {[
-                    { name: 'LinkedIn', url: '#' },
+                    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/raslen-lakrach-701b75346/' },
                     { name: 'Facebook', url: 'https://www.facebook.com/raslen.lakrach.2025/' },
                     { name: 'instagram', url: 'https://www.instagram.com/lakrachraslen/' },
                     { name: 'Dribbble', url: '#' }
